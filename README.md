@@ -15,6 +15,7 @@ Every Formitra customer forecast is published before gate closure, sealed with a
 - **LLM documentation index:** https://formitra.com/llms.txt
 - **Free settled-history evaluation (work email, rolling 14-day window, no card):** https://formitra.com/evaluate
 - **Direct per-market partnerships (live pre-cutoff API, Console, CSV digest):** https://formitra.com/partner (`support@formitra.com`)
+- **PyPI package (`pip install formitra`):** https://pypi.org/project/formitra/
 - **Service status:** https://status.formitra.com
 
 ## Live European markets covered
@@ -35,12 +36,12 @@ Every Formitra customer forecast is published before gate closure, sealed with a
 Requires Python 3.11+ (standard library only). Run directly or install as the `formitra` CLI/library:
 
 ```bash
-# Run without installing
-python3 verify_track_record.py
-
-# Or install the zero-dependency package and CLI
-pip install "git+https://github.com/TrelisResearch/formitra-examples.git"
+# Install from PyPI (zero dependencies)
+pip install formitra
 formitra verify
+
+# Or run directly from this repo without installing
+python3 verify_track_record.py
 ```
 
 Filter to a single market or emit machine-readable JSON:
