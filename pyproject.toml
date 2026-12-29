@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "formitra"
+version = "0.1.0"
+description = "Zero-dependency Python verifier and read-only API client for Formitra European electricity demand and residual load forecasts."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+  { name = "Formitra / Trelis Research", email = "support@formitra.com" },
+]
+keywords = [
+  "electricity",
+  "power-markets",
+  "demand-forecasting",
+  "residual-load",
+  "energy",
+  "neso",
+  "rte",
+  "smard",
+  "tso",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://formitra.com"
+"Track Record" = "https://formitra.com/track-record"
+Documentation = "https://formitra.com/docs"
+Repository = "https://github.com/TrelisResearch/formitra-examples"
+Status = "https://status.formitra.com"
+
+[project.scripts]
+formitra = "formitra.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/formitra"]

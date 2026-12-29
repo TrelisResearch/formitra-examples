@@ -32,17 +32,22 @@ Every Formitra customer forecast is published before gate closure, sealed with a
 
 ## 1. Independently verify the public track record (no API key)
 
-Requires Python 3.11+ (standard library only):
+Requires Python 3.11+ (standard library only). Run directly or install as the `formitra` CLI/library:
 
 ```bash
+# Run without installing
 python3 verify_track_record.py
+
+# Or install the zero-dependency package and CLI
+pip install "git+https://github.com/TrelisResearch/formitra-examples.git"
+formitra verify
 ```
 
 Filter to a single market or emit machine-readable JSON:
 
 ```bash
-python3 verify_track_record.py --market gb-demand-day-ahead
-python3 verify_track_record.py --json
+formitra verify --market gb-demand-day-ahead
+formitra verify --json
 ```
 
 `verify_track_record.py` downloads `https://formitra.com/track-record.csv` and verifies on every row:
